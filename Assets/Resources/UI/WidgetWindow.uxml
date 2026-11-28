@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="WidgetWindow.uss" />
+    <ui:VisualElement name="window" class="window">
+        <ui:VisualElement name="window-header" class="window__header">
+            <ui:Label name="window-title" class="window__title" text="Social Evolution" />
+        </ui:VisualElement>
+        <ui:VisualElement name="window-body" class="window__body" />
+        <ui:VisualElement name="window-footer" class="window__footer" />
+    </ui:VisualElement>
+</ui:UXML>
